@@ -24,8 +24,8 @@ class IssuedBook(Book):
 issued_book = IssuedBook(
     "Python Programming",
     "Guido van Rossum",
-    "Dheemanth",
-    "03-02-2026"
+    "Chiranth",
+    "04-02-2026"
 )
 
 issued_book.display_issued_book_details()
